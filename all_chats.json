@@ -1,0 +1,94 @@
+{
+  "timestamp": "2025-09-06T01:29:18.603506",
+  "global_user_profile": {
+    "name": null,
+    "preferences": {},
+    "important_facts": []
+  },
+  "all_chats": {
+    "5f8fcba1": {
+      "id": "5f8fcba1",
+      "title": "who is the CEO of Google",
+      "created_at": "2025-09-06T01:28:11.668473",
+      "last_updated": "2025-09-06T01:29:17.493430",
+      "messages": [
+        {
+          "role": "user",
+          "content": "who is the CEO of Google",
+          "timestamp": "2025-09-06T01:28:29.351446"
+        },
+        {
+          "role": "assistant",
+          "content": "Sundar Pichai has been the CEO of Alphabet Inc., Google's parent company, since 2019.",
+          "timestamp": "2025-09-06T01:28:30.019907"
+        },
+        {
+          "role": "user",
+          "content": "what is the most precious thing in world",
+          "timestamp": "2025-09-06T01:28:46.041244"
+        },
+        {
+          "role": "assistant",
+          "content": "That's a subjective question. Based on market value and rarity, diamonds are often considered one of the most precious things in the world.",
+          "timestamp": "2025-09-06T01:28:46.445297"
+        },
+        {
+          "role": "user",
+          "content": "tomorrow I have the interview but I don't know how to tell",
+          "timestamp": "2025-09-06T01:29:01.158026"
+        },
+        {
+          "role": "assistant",
+          "content": "You're getting nervous about your interview tomorrow. Don't worry, it's normal. Just be yourself, practice your responses, and be confident. What specific part of the interview are you worried about?",
+          "timestamp": "2025-09-06T01:29:01.490374"
+        },
+        {
+          "role": "user",
+          "content": "I want to propose my girlfriend could you please tell me how to do it",
+          "timestamp": "2025-09-06T01:29:16.962572"
+        },
+        {
+          "role": "assistant",
+          "content": "That's romantic. Tell her how you feel in a genuine and sincere way. Consider proposing in a special location that holds meaning for the two of you. What's the plan for the proposal?",
+          "timestamp": "2025-09-06T01:29:17.493430"
+        }
+      ],
+      "working_conversation": [
+        {
+          "role": "user",
+          "content": "who is the CEO of Google"
+        },
+        {
+          "role": "assistant",
+          "content": "Sundar Pichai has been the CEO of Alphabet Inc., Google's parent company, since 2019."
+        },
+        {
+          "role": "user",
+          "content": "what is the most precious thing in world"
+        },
+        {
+          "role": "assistant",
+          "content": "That's a subjective question. Based on market value and rarity, diamonds are often considered one of the most precious things in the world."
+        },
+        {
+          "role": "user",
+          "content": "tomorrow I have the interview but I don't know how to tell"
+        },
+        {
+          "role": "assistant",
+          "content": "You're getting nervous about your interview tomorrow. Don't worry, it's normal. Just be yourself, practice your responses, and be confident. What specific part of the interview are you worried about?"
+        },
+        {
+          "role": "user",
+          "content": "I want to propose my girlfriend could you please tell me how to do it"
+        },
+        {
+          "role": "assistant",
+          "content": "That's romantic. Tell her how you feel in a genuine and sincere way. Consider proposing in a special location that holds meaning for the two of you. What's the plan for the proposal?"
+        }
+      ],
+      "message_count": 8
+    }
+  },
+  "current_chat_id": "5f8fcba1"
+}
